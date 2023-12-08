@@ -7,3 +7,4 @@
 Use `git status`to list all new or `modified` files that haven't yet been committed.
 
 `#ff0000`
+The background color is `#ffffff` for light mode and `#000000` for dark mode.
