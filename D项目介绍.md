@@ -24,5 +24,4 @@ Hi, I'm Mona. You might recognize me as GitHub's mascot.
 |     3|               |
 
 | rank| wwwww|
-|----:|------|
 |1    |      |
